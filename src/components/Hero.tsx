@@ -8,7 +8,7 @@ export default function Hero() {
     >
       <div className="md:w-1/2 space-y-stack-md">
         <h1 className="font-headline text-display-lg-mobile md:text-display-lg text-on-background">
-          <span className="block text-xl text-secondary mb-2 font-headline">
+          <span className="block text-4xl text-secondary mb-2 font-headline">
             {profile.name}
           </span>
           Développeur Full Stack <br />

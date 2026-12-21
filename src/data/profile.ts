@@ -19,7 +19,7 @@ import type {
 
 export const profile = {
   brand: 'DryhFolio',
-  name: 'Landry Ramampiandra',
+  name: 'Ramampiandra Andriniaina Landry',
   fullName: 'Andriniaina Landry Ramampiandra',
   role: 'Développeur Full Stack',
   gradientRole: 'Web, Mobile & Desktop',
@@ -37,13 +37,13 @@ export const profile = {
   socials: {
     linkedin: {
       label: 'Landry Ramampiandra',
-      url: 'https://www.linkedin.com/in/landry-ramampiandra',
+      url: 'https://www.linkedin.com/in/landry-ramampiandra-162aa7278/',
     },
     facebook: {
       label: 'Landry Ramampiandra',
-      url: 'https://www.facebook.com/landry.ramampiandra',
+      url: 'https://www.facebook.com/landry.ramampiandra13',
     },
-    github: { label: 'GitHub', url: 'https://github.com' },
+    github: { label: 'GitHub', url: 'https://github.com/LandryRamampiandra' },
   },
   languages: ['Malgache', 'Français', 'Anglais'],
   hobbies: [
